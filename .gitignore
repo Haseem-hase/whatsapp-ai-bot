@@ -1,0 +1,25 @@
+
+# Dependencies
+node_modules/
+
+# WhatsApp authentication and session
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+
+# Editor
+.vscode/
